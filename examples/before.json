@@ -1,0 +1,10 @@
+{
+  "scope": "museum-guide",
+  "facts": {"text": "draft-a", "photo-rights": "terms-a", "template": "grid-a"},
+  "decisions": {
+    "copy-review": ["text"],
+    "cover-photo": ["photo-rights"],
+    "layout": ["template"],
+    "print-review": ["text", "photo-rights", "template"]
+  }
+}
