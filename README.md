@@ -1,15 +1,16 @@
 # Decision Diff
 
-**The text changed. The photo rights went missing. Do we really need to review the layout again?**
+![A new draft and missing photo terms put the cover photo and print review on hold. Recheck the copy. The layout reference is unchanged.](assets/cover.png)
 
-A museum is revising its guide. The editor has a new draft, the designer
-is using the same template, and nobody can find the photo terms. The
-decision about layout in this example depends only on the template.
-The print review needs all three records.
+**Does the designer need to start over?** A museum has a new draft of its
+guide and can't find the photo terms. The designer is using the same
+template. In this example, that's the only record the layout review used.
+The print review needs all three.
 
-## Try it
+## Compare the records
 
-Run from the repository root with Python 3.13 or 3.14. No extra packages are needed:
+Run from the repository root with Python 3.13 or 3.14. No extra packages
+are needed. **Expect exit code 1:** at least one review needs attention.
 
 ```sh
 python3 -IB decision_diff.py examples/before.json examples/after.json
@@ -26,8 +27,9 @@ Reference comparison only. No permission to act.
 To check the first line, compare the `text` entry in
 [before.json](examples/before.json) and [after.json](examples/after.json).
 It changed from `draft-a` to `draft-b`. The layout row has no text dependency.
+The print row shows both the new draft and the missing photo terms.
 
-The example intentionally exits 1. Now compare the same identifiers:
+Now compare the same identifiers:
 
 ```sh
 python3 -IB decision_diff.py examples/before.json examples/same.json
@@ -35,7 +37,7 @@ python3 -IB decision_diff.py examples/before.json examples/same.json
 
 All four rows should be unchanged and the command should exit 0.
 
-## What changed?
+## How to read a result
 
 The baseline lists which facts each decision used.
 The second file supplies the current identifiers. It cannot
@@ -87,7 +89,7 @@ They also check that new evidence cannot fill a gap in the historical record.
 
 ## License
 
-The [MIT License](LICENSE) covers the code, tests, examples and documentation.
+The [MIT License](LICENSE) covers the code, tests, examples, cover art and documentation.
 Use of the Difference Theory name or logo does not imply endorsement.
 
 [Report a concern](SECURITY.md) · [Difference Theory](https://differencetheory.com/)
