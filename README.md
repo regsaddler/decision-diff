@@ -82,10 +82,11 @@ python3 -B -m unittest discover -s tests -v
 The tests change each fact in turn and check which decisions move.
 They also check that new evidence cannot fill a gap in the historical record.
 
-## Two related checks
+## Related checks
 
-- **Boundary Snapshot**: can the same summary describe two opposite decisions?
-- **Consensus Is Not Evidence of Independence**: are five matching reports independent, or are they quoting one another?
+- [Boundary Snapshot](https://github.com/regsaddler/boundary-snapshot) · Two logs agree on all twelve counts. Why does one say yes and the other no?
+- [Consensus Is Not Evidence](https://github.com/regsaddler/consensus-is-not-evidence) · Independent reports? Follow five accounts of a bridge opening to find their shared source.
+- [Chief of Staff Lite](https://github.com/regsaddler/chief-of-staff-lite) · Two yes votes hide a change in the approval rule. Does each role still have an independent veto? Try one yes instead.
 
 ## License
 
